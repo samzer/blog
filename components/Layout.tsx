@@ -26,7 +26,7 @@ export default function Layout({ children }: LayoutProps) {
                 <Link href="/">{siteConfig.title}</Link>
               </h1>
               <p className="tagline">{siteConfig.author.summary}</p>
-              <p className="roles">Product & Tech Leader · Fintech · AI Engineer · Data Storyteller</p>
+              <p className="roles">Building AI-native financing businesses and transforming financial decision-making through data.</p>
 
               <nav>
                 <Link href="/">Blog</Link>
