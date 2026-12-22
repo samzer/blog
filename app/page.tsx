@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import Layout from '@/components/Layout'
-import PostHeatmap from '@/components/PostHeatmap'
 import AtomCat from '@/components/AtomCat'
 import PixelTrail from '@/components/PixelTrail'
 import { getAllPosts, parseTags } from '@/lib/posts'
@@ -51,7 +50,6 @@ export default function HomePage() {
   return (
     <Layout>
       <h3>Posts</h3>
-      <PostHeatmap posts={posts} />
       <AtomCat />
       <PixelTrail />
       <ul className="post-list">
